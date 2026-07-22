@@ -1,0 +1,22 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models
+models/*.pkl
+
+# Dataset
+data/netflix_titles.csv
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db

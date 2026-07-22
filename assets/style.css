@@ -1,0 +1,52 @@
+body {
+    background-color: #111111;
+}
+
+
+.main-title {
+
+    color: #E50914;
+    font-size: 45px;
+    font-weight: bold;
+    text-align: center;
+
+}
+
+
+.subtitle {
+
+    color: white;
+    text-align: center;
+    font-size:20px;
+
+}
+
+
+.card {
+
+    background-color:#1c1c1c;
+    padding:20px;
+    border-radius:15px;
+    color:white;
+    margin:10px;
+
+}
+
+
+.metric {
+
+    color:#E50914;
+    font-size:35px;
+    font-weight:bold;
+
+}
+
+
+.stButton>button {
+
+    background-color:#E50914;
+    color:white;
+    border-radius:10px;
+    width:100%;
+
+}
